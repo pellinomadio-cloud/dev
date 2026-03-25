@@ -1,0 +1,5 @@
+{
+  "name": "Naira Receipt Generator",
+  "description": "Generate professional transaction receipts with custom source, institution, and amount details.",
+  "requestFramePermissions": []
+}
